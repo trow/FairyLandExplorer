@@ -1,0 +1,290 @@
+BACKUP ~FairyLandExplorer/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v1.31~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~FairyLandExplorer/tra/schinese/gamefle.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~FairyLandExplorer/lib/fl#add_kit_ee.tpa~
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~FairyLandExplorer~
+
+//宗派可用武器(clasweap.2da)
+~FairyLandExplorer 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~FairyLandExplorer 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+
+//宗派属性要求(abclasrq.2da)
+~FairyLandExplorer 15 15 15 15 15 15~
+
+//宗派属性修正(abclsmod.2da)
+~FairyLandExplorer 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~FairyLandExplorer 15 15 15 15 15 15~
+
+//宗派转职要求2(abdcscrq.2da)
+~FairyLandExplorer 15 15 15 15 15 15~
+
+//宗派可选阵营(alignmnt.2da)
+~FairyLandExplorer 1 1 1 1 1 1 1 1 1~
+
+//宗派可转职业(dualclas.2da)
+~FairyLandExplorer 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~FairyLandExplorer\2da\clabfle.2DA~
+
+//适用种族(k_d_h)
+~K_T_D K_T_E K_T_G K_T_H K_T_HE K_T_HL K_T_HO~
+
+//禁用物品及职业类型(kitlist)
+~0x00040000 4~
+
+//高等级能力2DA文件名称(ludrd)
+~fle~
+
+//TOB初始装备
+~*  *  *  BAG29 BAG02 BAG03 BAG04 BAG05 BAG06 BOW19 BRAC06* BOOT01 AMUL21 BRAC15 BELT10 * * * POTN52,5* STAF20~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = FairyLandExplorer END
+END
+
+
+//技能//
+
+COPY ~FairyLandExplorer/spells/spin#fl1.spl~      ~override/spin#fl1.spl~
+SAY NAME1 @150000
+SAY UNIDENTIFIED_DESC @150100
+
+COPY ~FairyLandExplorer/spells/fle001.spl~      ~override/fle001.spl~
+SAY NAME1 @150001
+SAY UNIDENTIFIED_DESC @150002
+
+COPY ~FairyLandExplorer/spells/fle101.spl~      ~override/fle101.spl~
+SAY NAME1 @150013
+SAY UNIDENTIFIED_DESC @150014
+
+COPY ~FairyLandExplorer/spells/fle102.spl~      ~override/fle102.spl~
+SAY NAME1 @150015
+SAY UNIDENTIFIED_DESC @150016
+
+COPY ~FairyLandExplorer/spells/fle103.spl~      ~override/fle103.spl~
+SAY NAME1 @150017
+SAY UNIDENTIFIED_DESC @150018
+
+COPY ~FairyLandExplorer/spells/fle104.spl~      ~override/fle104.spl~
+SAY NAME1 @150019
+SAY UNIDENTIFIED_DESC @150020
+
+COPY ~FairyLandExplorer/spells/fle201.spl~      ~override/fle201.spl~
+SAY NAME1 @150021
+SAY UNIDENTIFIED_DESC @150022
+
+COPY ~FairyLandExplorer/spells/fle202.spl~      ~override/fle202.spl~
+SAY NAME1 @150023
+SAY UNIDENTIFIED_DESC @150024
+
+COPY ~FairyLandExplorer/spells/fle202a.spl~      ~override/fle202a.spl~
+
+COPY ~FairyLandExplorer/spells/fle203.spl~      ~override/fle203.spl~
+SAY NAME1 @150025
+SAY UNIDENTIFIED_DESC @150026
+
+COPY ~FairyLandExplorer/spells/fle203a.spl~      ~override/fle203a.spl~
+
+COPY ~FairyLandExplorer/spells/fle204.spl~      ~override/fle204.spl~
+SAY NAME1 @150027
+SAY UNIDENTIFIED_DESC @150028
+
+COPY ~FairyLandExplorer/spells/fle204a.spl~      ~override/fle204a.spl~
+SAY NAME1 @150029
+SAY UNIDENTIFIED_DESC @150030
+
+COPY ~FairyLandExplorer/spells/fle204b.spl~      ~override/fle204b.spl~
+SAY NAME1 @150031
+SAY UNIDENTIFIED_DESC @150032
+
+COPY ~FairyLandExplorer/spells/fle204c.spl~      ~override/fle204c.spl~
+SAY NAME1 @150033
+SAY UNIDENTIFIED_DESC @150034
+
+COPY ~FairyLandExplorer/spells/fle204d.spl~      ~override/fle204d.spl~
+SAY NAME1 @150035
+SAY UNIDENTIFIED_DESC @150036
+
+COPY ~FairyLandExplorer/spells/fle204e.spl~      ~override/fle204e.spl~
+SAY NAME1 @150037
+SAY UNIDENTIFIED_DESC @150038
+
+
+COPY ~FairyLandExplorer/spells/fle301.spl~      ~override/fle301.spl~
+SAY NAME1 @150039
+SAY UNIDENTIFIED_DESC @150040
+
+COPY ~FairyLandExplorer/spells/fle302.spl~      ~override/fle302.spl~
+SAY NAME1 @150041
+SAY UNIDENTIFIED_DESC @150042
+
+COPY ~FairyLandExplorer/spells/fle303.spl~      ~override/fle303.spl~
+SAY NAME1 @150043
+SAY UNIDENTIFIED_DESC @150044
+
+COPY ~FairyLandExplorer/spells/fle303a.spl~      ~override/fle303a.spl~
+
+COPY ~FairyLandExplorer/spells/fle303b.spl~      ~override/fle303b.spl~
+
+
+//高阶技能//
+
+COPY ~FairyLandExplorer/spells/fleg01.spl~      ~override/fleg01.spl~
+SAY NAME1 @150101
+SAY UNIDENTIFIED_DESC @150102
+
+COPY ~FairyLandExplorer/spells/fleg1a.spl~      ~override/fleg1a.spl~
+
+COPY ~FairyLandExplorer/spells/fleg1aa.spl~      ~override/fleg1aa.spl~
+
+COPY ~FairyLandExplorer/spells/fleg1b.spl~      ~override/fleg1b.spl~
+
+COPY ~FairyLandExplorer/spells/fleg1c.spl~      ~override/fleg1c.spl~
+
+COPY ~FairyLandExplorer/spells/flegcc.spl~      ~override/flegcc.spl~
+
+COPY ~FairyLandExplorer/spells/fleg1d.spl~      ~override/fleg1d.spl~
+
+
+COPY ~FairyLandExplorer/spells/fleg02.spl~      ~override/fleg02.spl~
+SAY NAME1 @150201
+SAY UNIDENTIFIED_DESC @150202
+
+COPY ~FairyLandExplorer/spells/fleg2a.spl~      ~override/fleg2a.spl~
+SAY NAME1 @150203
+SAY UNIDENTIFIED_DESC @150204
+
+COPY ~FairyLandExplorer/spells/fleg2b.spl~      ~override/fleg2b.spl~
+
+COPY ~FairyLandExplorer/spells/fleg03.spl~      ~override/fleg03.spl~
+SAY NAME1 @150301
+SAY UNIDENTIFIED_DESC @150302
+
+COPY ~FairyLandExplorer/spells/fleg04.spl~      ~override/fleg04.spl~
+SAY NAME1 @150401
+SAY UNIDENTIFIED_DESC @150402
+
+COPY ~FairyLandExplorer/spells/fleg05.spl~      ~override/fleg05.spl~
+SAY NAME1 @150501
+SAY UNIDENTIFIED_DESC @150502
+
+COPY ~FairyLandExplorer/spells/fleg06.spl~      ~override/fleg06.spl~
+SAY NAME1 @150601
+SAY UNIDENTIFIED_DESC @150602
+
+COPY ~FairyLandExplorer/spells/fleg07.spl~      ~override/fleg07.spl~
+SAY NAME1 @150701
+SAY UNIDENTIFIED_DESC @150702
+
+
+
+COPY ~FairyLandExplorer/spells/fles1.spl~      ~override/fles1.spl~
+SAY NAME1 @150111
+SAY UNIDENTIFIED_DESC @150112
+
+COPY ~FairyLandExplorer/spells/fles1c.spl~      ~override/fles1c.spl~
+
+COPY ~FairyLandExplorer/spells/flescc.spl~      ~override/flescc.spl~
+
+COPY ~FairyLandExplorer/spells/fleb1.spl~      ~override/fleb1.spl~
+
+COPY ~FairyLandExplorer/spells/fleb2.spl~      ~override/fleb2.spl~
+
+
+//物品写入//
+
+COPY ~FairyLandExplorer/items/fle1.itm~       ~override/fle1.itm~
+SAY NAME2 @150113
+SAY IDENTIFIED_DESC @150114
+
+COPY ~FairyLandExplorer/items/fle1a.itm~       ~override/fle1a.itm~
+SAY NAME2 @150115
+SAY IDENTIFIED_DESC @150116
+
+COPY ~FairyLandExplorer/items/fle1b.itm~       ~override/fle1b.itm~
+SAY NAME2 @150117
+SAY IDENTIFIED_DESC @150118
+
+COPY ~FairyLandExplorer/items/fle1c.itm~       ~override/fle1c.itm~
+SAY NAME2 @150119
+SAY IDENTIFIED_DESC @150120
+
+COPY ~FairyLandExplorer/items/fle1d.itm~       ~override/fle1d.itm~
+SAY NAME2 @150121
+SAY IDENTIFIED_DESC @150122
+
+COPY ~FairyLandExplorer/items/fleg1.itm~       ~override/fleg1.itm~
+SAY NAME2 @150123
+SAY IDENTIFIED_DESC @150124
+
+COPY ~FairyLandExplorer/items/fleg1a.itm~       ~override/fleg1a.itm~
+SAY NAME2 @150125
+SAY IDENTIFIED_DESC @150126
+
+COPY ~FairyLandExplorer/items/fleg1b.itm~       ~override/fleg1b.itm~
+SAY NAME2 @150127
+SAY IDENTIFIED_DESC @150128
+
+COPY ~FairyLandExplorer/items/fleg1c.itm~       ~override/fleg1c.itm~
+SAY NAME2 @150129
+SAY IDENTIFIED_DESC @150130
+
+COPY ~FairyLandExplorer/items/fleg1d.itm~       ~override/fleg1d.itm~
+SAY NAME2 @150131
+SAY IDENTIFIED_DESC @150132
+
+
+//生物名称写入//
+
+COPY ~FairyLandExplorer/cre/fle204a.cre~       ~override/fle204a.cre~
+SAY NAME1 @151006
+SAY NAME2 @151006
+
+COPY ~FairyLandExplorer/cre/fle204b.cre~       ~override/fle204b.cre~
+SAY NAME1 @151007
+SAY NAME2 @151007
+
+COPY ~FairyLandExplorer/cre/fle204c.cre~       ~override/fle204c.cre~
+SAY NAME1 @151008
+SAY NAME2 @151008
+
+COPY ~FairyLandExplorer/cre/fle204d.cre~       ~override/fle204d.cre~
+SAY NAME1 @151009
+SAY NAME2 @151009
+
+COPY ~FairyLandExplorer/cre/fle204e.cre~       ~override/fle204e.cre~
+SAY NAME1 @151010
+SAY NAME2 @151010
+
+
+COPY ~FairyLandExplorer/eff~ ~override~
+
+COPY ~FairyLandExplorer/2da~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
